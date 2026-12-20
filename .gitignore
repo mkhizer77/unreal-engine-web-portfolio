@@ -1,0 +1,40 @@
+# Unreal Engine: generated, rebuilt by the engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*/Binaries/
+*/DerivedDataCache/
+*/Intermediate/
+*/Saved/
+
+# Packaged builds: the playable build is published as a GitHub Release, not committed
+*/Packaged/
+*/Builds/
+
+# Pak ordering logs (machine-specific paths)
+WebSpike/Build/Wasm/FileOpenOrder/
+
+# Source art that is not redistributed here (see "Credits and licences" in README.md)
+WebSpike/SourceArt/anim/
+WebSpike/SourceArt/avatar/
+WebSpike/SourceArt/avatar-pack/
+WebSpike/SourceArt/khizer-avatar-pack/
+WebSpike/SourceArt/scans/
+# Full-size scans; the decimated .obj copies beside them are what the build scripts read
+WebSpike/SourceArt/smk/*.stl
+
+# Local working files
+genimage/
+engine-leftovers/
+.claude/
+*.zip
+
+# OS / tooling
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.xcworkspace
+*.sln

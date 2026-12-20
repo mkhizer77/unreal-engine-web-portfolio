@@ -1,0 +1,482 @@
+{
+  "_source": "Everything except 'stops' is copied verbatim from 'Berlin Portfolio — Rebuild Guide for Unreal Engine' (Text content section): do not reword it. 'stops' is the short version the journey shows: each stop has a title that stands in the world, one line that is always on its card, and details that stay folded until the visitor opens the card. A project's 'cover' is a picture in SourceArt/covers and its 'video' an address the details offer to play (YouTube, Vimeo, or a file under the page's shell/ or media/ folder); leave either empty for none. 'tech', 'video', 'link' and 'link_label' are taken from portfolio-projects.txt (the project list of the earlier site). The two video addresses are the other way round in that file (each is the other project's video); they are set right here. Hulla and VR Demos are not in the guide: their text is drafted from those projects' own READMEs.",
+  "stops": {
+    "intro": {
+      "title": "Hi, I'm Khizer",
+      "summary": "Senior Engineer. 10 years in games, 3D, XR and multiplayer.",
+      "details": "10+ shipped games, one with 50M+ downloads. Runtime 3D and photoreal render pipelines. Five years at Soulside building world-building tools and a multiplayer XR shopping experience.\nThis virtual world is my portfolio."
+    },
+    "skills": [
+      {
+        "title": "Gameplay",
+        "summary": "Mechanics, AI and game feel in Unity and C#.",
+        "details": "Gameplay systems, behaviour-tree AI, animation and physics. Also Three.js and Phaser on the web."
+      },
+      {
+        "title": "XR",
+        "summary": "Quest VR, hand tracking and AR.",
+        "details": "Meta Quest, OpenXR, XR Interaction Toolkit 3, hand tracking, AR Foundation, world-space UI."
+      },
+      {
+        "title": "3D Applications",
+        "world": "3D\nAPPLICATIONS",
+        "summary": "Virtual worlds people build and share.",
+        "details": "Runtime world building, social features and photoreal rendering."
+      },
+      {
+        "title": "Optimisation",
+        "summary": "60 fps on mid-range devices.",
+        "details": "Profiling, memory, Addressables and build size, tuned down to low-end phones."
+      },
+      {
+        "title": "Tooling",
+        "summary": "Tools and pipelines that keep a team shipping.",
+        "details": "Editor scripting, native plugins, EditMode and PlayMode tests, CI/CD with GitHub Actions and Unity Cloud Build."
+      }
+    ],
+    "career": {
+      "title": "A Decade of Shipping",
+      "summary": "Four studios and 10+ shipped games since 2015.",
+      "rows": [
+        {
+          "label": "2015-17",
+          "text": "Ozi Technology, Lahore. Game Developer: 5+ commercial 3D titles."
+        },
+        {
+          "label": "2017-18",
+          "text": "Mindravel Interactive, Lahore. Software Engineer: casual games, live updates on the UAE's #1 city sim."
+        },
+        {
+          "label": "2018-20",
+          "text": "Tintash, Lahore. Senior Software Engineer and Scrum Master: Nail Salon 3D, Room Builder."
+        },
+        {
+          "label": "2020-26",
+          "text": "Soulside, Berlin. Senior Unity Engineer, team lead: a live 3D social app, Quest VR, 200-avatar rooms."
+        },
+        {
+          "label": "2026 on",
+          "text": "Independent, Berlin. Built this world; a VR project is next."
+        }
+      ]
+    },
+    "projects": [
+      {
+        "title": "Hulla",
+        "details": "South Asian card games for friends who are apart: Thulla and Rung with voice chat, on Android and iOS.",
+        "cover": "13.png",
+        "video": "",
+        "tech": "Unity · C# · Nakama · TypeScript · LiveKit",
+        "link_label": "Website",
+        "link": "https://playhulla.pages.dev"
+      },
+      {
+        "title": "Nail Salon 3D",
+        "details": "Core mechanics and build automation for publisher Lion Studios, tuned for low-end devices. Topped the iOS and Android charts.",
+        "cover": "01.png",
+        "video": "",
+        "tech": "Unity · C# · iOS · Android",
+        "link_label": "Play Store",
+        "link": "https://play.google.com/store/apps/details?id=com.tintash.nailsalon"
+      },
+      {
+        "title": "Soulside",
+        "details": "A live 3D social app, five years in production: branded worlds, 200 networked avatars with voice, Meta Quest VR, 60 fps on mid-range.",
+        "cover": "02.png",
+        "video": "",
+        "tech": "Unity · C# · Firebase · Addressables · Meta Quest",
+        "link_label": "App Store",
+        "link": "https://apps.apple.com/us/app/soul-to-soul-3d-journaling/id1595817730"
+      },
+      {
+        "title": "Novi: Visual IQ",
+        "details": "Spatial-reasoning puzzles with an on-device hint search. Casual Connect USA 2019 finalist.",
+        "cover": "07.png",
+        "video": "",
+        "tech": "Unity · C# · procedural generation",
+        "link_label": "Play Store",
+        "link": "https://play.google.com/store/apps/details?id=com.tintash.novi"
+      },
+      {
+        "title": "VR Demos",
+        "details": "Fieldmate, a mixed-reality maintenance companion for Quest 3, and seven smaller hand-tracking demos.",
+        "cover": "14.png",
+        "video": "",
+        "tech": "Unity 6 · OpenXR · XR Interaction Toolkit 3 · XR Hands",
+        "link_label": "GitHub",
+        "link": "https://github.com/mkhizer77/fieldmate"
+      }
+    ],
+    "more": {
+      "title": "More Projects",
+      "summary": "Nine more shipped projects.",
+      "_note": "Each of these is a page of the More Projects stop. 'cover' is a file in SourceArt/covers; 'video' is a YouTube or Vimeo address, or a file under the page's shell/ or media/ folder. Empty: no picture, no video button.",
+      "pages": [
+        {
+          "title": "Zayed The Leader",
+          "cover": "03.png",
+          "video": "",
+          "tech": "Unity · C# · iOS · Android",
+          "link_label": "Project page",
+          "link": "https://mindravel.com/portfolios/zayed-the-leader-game/"
+        },
+        {
+          "title": "Gulp.io",
+          "cover": "04.png",
+          "video": "https://www.youtube.com/watch?v=f5-DR72L0vg",
+          "tech": "Unity · C# · behaviour trees",
+          "link_label": "",
+          "link": ""
+        },
+        {
+          "title": "Room Builder",
+          "cover": "05.png",
+          "video": "https://www.youtube.com/watch?v=ljOgzwsufU8",
+          "tech": "Unity · MAXScript · Windows · macOS · WebGL",
+          "link_label": "Case study",
+          "link": "https://tintash.com/portfolio/decorist-room-builder/"
+        },
+        {
+          "title": "Nursery 3D",
+          "cover": "06.png",
+          "video": "",
+          "tech": "Three.js · WebGL · JavaScript",
+          "link_label": "Press",
+          "link": "https://www.prnewswire.com/news-releases/buybuy-baby-expands-design-squad-suite-of-digital-shopping-services-with-launch-of-interactive-3d-nursery-design-tool-301215817.html"
+        },
+        {
+          "title": "Merge Factories",
+          "cover": "08.png",
+          "video": "",
+          "tech": "Unity · C# · 2D",
+          "link_label": "Project page",
+          "link": "https://mindravel.com/portfolios/merge-factories/"
+        },
+        {
+          "title": "Color Dunk",
+          "cover": "09.png",
+          "video": "",
+          "tech": "Unity · C#",
+          "link_label": "",
+          "link": ""
+        },
+        {
+          "title": "Mr Pang",
+          "cover": "10.png",
+          "video": "",
+          "tech": "Unity · C#",
+          "link_label": "",
+          "link": ""
+        },
+        {
+          "title": "Tarzen Swing",
+          "cover": "11.png",
+          "video": "",
+          "tech": "Unity · C# · iOS · Android",
+          "link_label": "",
+          "link": ""
+        },
+        {
+          "title": "Cube Space",
+          "cover": "12.png",
+          "video": "",
+          "tech": "Unity · C#",
+          "link_label": "",
+          "link": ""
+        }
+      ]
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "summary": "Let's talk about games, XR and 3D.",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/khizer-khalid-849b7886"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mkhizer77"
+        },
+        {
+          "label": "Email",
+          "url": "mailto:khizer.khalid1@gmail.com"
+        },
+        {
+          "label": "Résumé",
+          "url": "shell/Khizer_Khalid_Resume.pdf"
+        }
+      ]
+    }
+  },
+  "name": "Khizer Khalid",
+  "role": "Senior Engineer | Unity | Gameplay | XR | 3D Applications",
+  "intro": {
+    "title": "Hi, I'm Khizer",
+    "subtitle": "A Senior Engineer with 10 years in games, 3D, XR and multiplayer. I've shipped 10+ games (one with 50M+ downloads), built runtime 3D and photoreal render pipelines, and spent 5 years at Soulside creating world-building tools and a multiplayer XR shopping experience.\nThis virtual world is my portfolio."
+  },
+  "places": {
+    "gate": "Brandenburger Tor",
+    "dom": "Berliner Dom",
+    "alex": "Alexanderplatz",
+    "oberbaum": "Oberbaumbrücke",
+    "warschauer": "Warschauer Straße",
+    "gallery": "East Side Gallery"
+  },
+  "skill_banner": "Come Along On My Skill Ride",
+  "skills": [
+    {
+      "title": "Game Development",
+      "subtitle": "Gameplay, AI Behavior Trees, Animation, Physics; tools: Unity, C#, Three.js, Phaser"
+    },
+    {
+      "title": "3D Applications",
+      "subtitle": "Virtual Worlds, Runtime World Building, Social Elements, Photo Realistic Rendering"
+    },
+    {
+      "title": "Optimisation",
+      "subtitle": "Performance, Profiling, Memory, Addressables, Build Size"
+    },
+    {
+      "title": "UI",
+      "subtitle": "uGUI, UI Toolkit, Figma"
+    },
+    {
+      "title": "XR",
+      "subtitle": "Meta Quest, OpenXR, XR Interaction Toolkit 3, Hand Tracking, AR Foundation, World UI"
+    },
+    {
+      "title": "Tooling",
+      "subtitle": "Editor Scripting, Native Plugins, Unity Test Framework (EditMode + PlayMode), CI/CD, GitHub Actions CI, Unity Cloud Build"
+    },
+    {
+      "title": "Backend",
+      "subtitle": "Firebase, REST, Google Cloud, Cloudflare Workers"
+    },
+    {
+      "title": "Multiplayer",
+      "subtitle": "Photon, Mirror, Agora"
+    }
+  ],
+  "career_banner": "A Decade of Shipping",
+  "chapters": {
+    "_note": "What comes up on entering a chapter: a short line, then the headline on the band.",
+    "Skills": {
+      "lead": "First, the craft",
+      "headline": "What I do best"
+    },
+    "Career": {
+      "lead": "How I got here",
+      "headline": "The road so far"
+    },
+    "Projects": {
+      "lead": "Shipped and played",
+      "headline": "The work"
+    },
+    "Contact": {
+      "lead": "Last stop",
+      "headline": "Say hello"
+    }
+  },
+  "career": [
+    {
+      "station": "OZI TECHNOLOGY",
+      "title": "Ozi Technology · Game Developer",
+      "subtitle": "Lahore, 2015-17. Where it started. Shipped 5+ commercial 3D titles, vehicle sims and FPS, building gameplay, AI and animation systems."
+    },
+    {
+      "station": "MINDRAVEL",
+      "title": "Mindravel Interactive · Software Engineer",
+      "subtitle": "Lahore, 2017-18. Casual and hyper-casual games from prototype to publish; ran live updates on the #1 city sim in the UAE."
+    },
+    {
+      "station": "TINTASH",
+      "title": "Tintash · Senior Software Engineer · Scrum Master",
+      "subtitle": "Lahore, 2018-20. Nail Salon 3D reached 50M+ downloads; Room Builder's photoreal room previews shipped into Bed Bath & Beyond stores."
+    },
+    {
+      "station": "KREUZBERG",
+      "title": "Soulside GmbH · Senior Unity Engineer · led a cross-functional team",
+      "subtitle": "Berlin, 2020-26. Owned a live 3D social app end to end for five years: world-building tools, Quest VR, 200-avatar rooms with voice."
+    },
+    {
+      "station": "WARSCHAUER STRASSE",
+      "title": "Independent Developer",
+      "subtitle": "Berlin, since May 2026. Built this world. Next: a VR project in the works"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hulla",
+      "company": "Independent",
+      "tag": "in playtest",
+      "subtitle": "The games South Asian friends play when they are in the same room, rebuilt so the same group gets the same evening from anywhere. Thulla and Rung so far, on Android and iOS, with voice chat and one authoritative server.",
+      "palette": [
+        "#e8432d",
+        "#ffd9a0",
+        "#3a1410",
+        "#ffffff"
+      ]
+    },
+    {
+      "title": "VR Demos",
+      "company": "Independent · Meta Quest 3",
+      "tag": "Fieldmate",
+      "subtitle": "Fieldmate: an AI-assisted mixed-reality maintenance companion for Meta Quest 3. A digital twin of an industrial pump skid stands in your real room; a small holographic mate walks you through a real maintenance procedure, checks every action you take, stops you when something is unsafe, and answers questions by voice from the machine's manual. With it, seven smaller demos: darts, juggling, a portal, liquid, sharp text, hand particles and 360° video.",
+      "palette": [
+        "#4fc3f7",
+        "#0b1a22",
+        "#ffd24a",
+        "#c0392b"
+      ]
+    },
+    {
+      "title": "Nail Salon 3D",
+      "company": "Tintash · Lion Studios",
+      "tag": "50M+ downloads",
+      "subtitle": "Topped the iOS and Android charts, 50M+ downloads. Engineered its core mechanics and build automation for publisher Lion Studios, tuned for low-end devices.",
+      "palette": [
+        "#f2a3b3",
+        "#7a3b69",
+        "#ffd6e0",
+        "#3b2a4a"
+      ]
+    },
+    {
+      "title": "Soulside",
+      "company": "Soulside GmbH",
+      "tag": "2020-2026",
+      "subtitle": "Live 3D social app, five years in production: branded worlds, creation modes streamed via Addressables, 200 networked ReadyPlayerMe avatars with voice and text chat, Meta Quest VR versions, 60 fps on mid-range with near-zero crashes.",
+      "palette": [
+        "#3c6df0",
+        "#ffcc4d",
+        "#13213f",
+        "#9ad0ff"
+      ]
+    },
+    {
+      "title": "Zayed The Leader",
+      "company": "Mindravel Interactive",
+      "tag": "#1 in the UAE",
+      "subtitle": "The #1-ranked 3D city-building simulation in the UAE, extended with new mini-games and live-ops content, owning store releases and updates.",
+      "palette": [
+        "#d9a441",
+        "#1f6f5c",
+        "#f4e3c1",
+        "#8c2f2f"
+      ]
+    },
+    {
+      "title": "Gulp.io",
+      "company": "Tintash",
+      "tag": "AI that feels live",
+      "subtitle": "3D eat-and-grow game that feels like live multiplayer with 12-16 opponents: behaviour-tree AI with size-based targeting, pursuit and avoidance and growth tiers, LODs and post-processing tuned for low-end phones.",
+      "palette": [
+        "#38c172",
+        "#f6993f",
+        "#1c3d5a",
+        "#fff382"
+      ]
+    },
+    {
+      "title": "Room Builder",
+      "company": "Tintash · Bed Bath & Beyond",
+      "tag": "in US stores",
+      "subtitle": "Shipped into Bed Bath & Beyond US stores: a Unity to 3ds Max round-trip, 2D wireframe to runtime 3D, MAXScript scene rebuild, photoreal renders composited back into Unity.",
+      "palette": [
+        "#c8b6a6",
+        "#4a5d6e",
+        "#f3ede6",
+        "#a0522d"
+      ]
+    },
+    {
+      "title": "Nursery 3D",
+      "company": "buybuy BABY · Tintash",
+      "tag": "e-commerce 3D",
+      "subtitle": "Shoppable 3D nursery-design tool: Three.js / WebGL build with a pre-render pipeline compositing 100k+ product combinations.",
+      "palette": [
+        "#a8d8ea",
+        "#fcbad3",
+        "#ffffd2",
+        "#aa96da"
+      ]
+    },
+    {
+      "title": "Novi: Visual IQ",
+      "company": "Tintash",
+      "tag": "2019 finalist",
+      "subtitle": "Spatial-reasoning puzzles, Casual Connect USA 2019 finalist. Goal-oriented hint search assessing 100k+ states on-device, plus designer-facing level-generation tooling.",
+      "palette": [
+        "#6c5ce7",
+        "#00cec9",
+        "#2d3436",
+        "#fdcb6e"
+      ]
+    },
+    {
+      "title": "Merge Factories",
+      "company": "Mindravel Interactive",
+      "tag": "two titles, one engine",
+      "subtitle": "Merge-economy engine with an upgrade tree: rule-driven grid merging and data-driven resource and economy models; shipped twice, as Merge Factories and Merge Fish.",
+      "palette": [
+        "#e17055",
+        "#00b894",
+        "#ffeaa7",
+        "#2d3436"
+      ]
+    },
+    {
+      "title": "Color Dunk",
+      "company": "Mindravel Interactive",
+      "tag": "hyper-casual",
+      "subtitle": "A hyper-casual arcade game for iOS & Android.",
+      "palette": [
+        "#ff6b6b",
+        "#feca57",
+        "#48dbfb",
+        "#1dd1a1"
+      ]
+    },
+    {
+      "title": "Mr Pang",
+      "company": "Mindravel Interactive",
+      "tag": "arcade",
+      "subtitle": "The classic Pong, reimagined for touch.",
+      "palette": [
+        "#222f3e",
+        "#ff9f43",
+        "#c8d6e5",
+        "#ee5253"
+      ]
+    },
+    {
+      "title": "Tarzen Swing",
+      "company": "Tintash",
+      "tag": "one-tap runner",
+      "subtitle": "A one-tap hyper-casual runner with swing timing on a twisty endless road.",
+      "palette": [
+        "#2e8b57",
+        "#f4a261",
+        "#264653",
+        "#e9c46a"
+      ]
+    },
+    {
+      "title": "Cube Space",
+      "company": "Tintash",
+      "tag": "game jam",
+      "subtitle": "A quick demo created for an internal game jam at Tintash.",
+      "palette": [
+        "#0f0e17",
+        "#ff8906",
+        "#f25f4c",
+        "#e53170"
+      ]
+    }
+  ],
+  "contact": {
+    "title": "GET IN TOUCH",
+    "subtitle": "linkedin.com/in/khizer-khalid-849b7886  ·  github.com/mkhizer77  ·  khizer.khalid1@gmail.com"
+  }
+}
